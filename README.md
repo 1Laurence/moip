@@ -18,4 +18,5 @@
 
 - 依据 16 份课程课件整理；课件里的公式是图片，文字层抽不到，公式按课件知识点与教材补齐，以课件/教材为准。
 - 生成脚本在本地工作区 `_work/`（`site_data.py`、`site_questions.py`、`build_single.py`），改内容后重跑 `build_single.py` 再推 `index.html`。
-- 单文件 `index.html`，无外部依赖，GitHub Pages 直接托管。
+- 公式用 KaTeX 预渲染为 HTML（构建期完成，不依赖运行时 CDN）；样式与字体在同目录 `katex/` 下。
+- `index.html` 除 `katex/` 外无其他外部依赖，GitHub Pages 直接托管。
